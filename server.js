@@ -1,16 +1,16 @@
 import express, { application } from 'express';
 import dotenv from 'dotenv';
 import cors from 'cors';
-import plantRoutes from './routes/plantRoutes.js';
+import plantRoutes from './route/plantRoutes.js';
 import connectDB from './config/database.js';
-import contactRoutes from "./routes/contactRoutes.js";
-import authRoutes from './routes/authRoutes.js';
-import donateRoutes from './routes/donateRoutes.js';
-import testimonialRoutes from './routes/testimonialRoutes.js';
-import orderRoutes from "./routes/orderRoutes.js";
-import wishlistRoutes from "./routes/wishlistRoutes.js";
-import cartRoutes from "./routes/cartRoutes.js";
-import reviewRoutes from "./routes/reviewRoutes.js";
+import contactRoutes from "./route/contactRoutes.js";
+import authRoutes from './route/authRoutes.js';
+import donateRoutes from './route/donateRoutes.js';
+import testimonialRoutes from './route/testimonialRoutes.js';
+import orderRoutes from "./route/orderRoutes.js";
+import wishlistRoutes from "./route/wishlistRoutes.js";
+import cartRoutes from "./route/cartRoutes.js";
+import reviewRoutes from "./route/reviewRoutes.js";
 
 dotenv.config();
 const app = express();
