@@ -1,4 +1,4 @@
-import { data } from "react-router-dom";
+
 import Wishlist from "../models/Wishlist.js";
 
 export const addWishlist = async (req, res) => {
